@@ -8,6 +8,14 @@ dotenv.config({
 
 
 connectDB()
+.then(() => {
+    app.listen(process.env.PORT || 8000, () => {
+        console.log(`Server is started at the port : ${process.env.PORT}`)
+    })
+})
+.catch((err) => {
+    console.log("Mongo DB connection failed !!! ", err)
+})
 
 
 
