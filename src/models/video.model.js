@@ -3,7 +3,7 @@ import mongooseAggregatePaginate from "mongoose-aggregate-paginate-v2";
 
 const videoSchema = new Schema({
     videoFile: {
-        type: String,
+        type: String, //cloudinary url
         required: true
     },
     thumbnail: {
@@ -15,11 +15,11 @@ const videoSchema = new Schema({
         required: true
     },
     description: {
-         type: String,
+        type: String,
         required: true
     },
-    duration: {  //cloudnary url
-         type: Number,
+    duration: {  // information from cloudnary url
+        type: Number,
         required: true
     },
     views: {
